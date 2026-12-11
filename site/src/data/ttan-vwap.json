@@ -2,9 +2,9 @@
   "symbol": "TTAN",
   "feed": "yahoo-daily",
   "method": "Daily closing prices and volumes. quarterlyClosingVwap is each fiscal quarter's volume-weighted average of daily closing prices; this is not trade-level VWAP. rollingCloseVwap is a 63-session close-based reference series.",
-  "generatedAt": "2026-12-10T10:34:08.448811+00:00",
-  "firstDate": "2025-12-05",
-  "lastDate": "2026-12-09",
+  "generatedAt": "2026-12-11T11:38:43.482436+00:00",
+  "firstDate": "2025-12-08",
+  "lastDate": "2026-12-10",
   "sessions": 254,
   "quarterlyClosingVwap": [
     {
@@ -83,19 +83,13 @@
       "label": "FY27 Q4",
       "quarter": 4,
       "firstDate": "2026-11-02",
-      "lastDate": "2026-12-09",
-      "sessions": 27,
-      "volume": 36584860,
-      "volumeWeightedClose": 78.2965
+      "lastDate": "2026-12-10",
+      "sessions": 28,
+      "volume": 38416260,
+      "volumeWeightedClose": 78.1208
     }
   ],
   "data": [
-    {
-      "date": "2025-12-05",
-      "close": 105.6,
-      "volume": 4686600,
-      "rollingCloseVwap": 102.7942
-    },
     {
       "date": "2025-12-08",
       "close": 108.04,
@@ -1613,6 +1607,12 @@
       "close": 75.21,
       "volume": 1411100,
       "rollingCloseVwap": 69.346
+    },
+    {
+      "date": "2026-12-10",
+      "close": 74.61,
+      "volume": 1831400,
+      "rollingCloseVwap": 70.0968
     }
   ]
 }
