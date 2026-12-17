@@ -1,7 +1,7 @@
 {
   "symbol": "TTAN",
   "source": "Yahoo Finance daily Close and Volume; incremental refresh",
-  "updatedThrough": "2026-12-14",
+  "updatedThrough": "2026-12-16",
   "data": [
     {
       "date": "2025-10-13",
@@ -1477,7 +1477,17 @@
       "date": "2026-12-14",
       "close": 72.45,
       "volume": 1235000
+    },
+    {
+      "date": "2026-12-15",
+      "close": 71.33,
+      "volume": 1520100
+    },
+    {
+      "date": "2026-12-16",
+      "close": 67.33,
+      "volume": 2576800
     }
   ],
-  "updatedAt": "2026-12-16T09:54:41.726666+00:00"
+  "updatedAt": "2026-12-17T02:36:36.892954+00:00"
 }
